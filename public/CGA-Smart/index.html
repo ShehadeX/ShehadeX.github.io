@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="referrer" content="no-referrer" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./brand/cga-smart-app-icon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./brand/cga-smart-app-icon-180.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#00D5A4" />
+    <title>CGA-Smart 老年综合评估系统</title>
+    <style>
+      :root { color: #173a3a; background: #f5faf8; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", Arial, sans-serif; }
+      * { box-sizing: border-box; }
+      body { margin: 0; min-width: 320px; }
+      .portal { position: relative; display: flex; min-height: 100vh; padding: 48px 24px; overflow: hidden; flex-direction: column; justify-content: center; background: radial-gradient(circle at 8% 10%, rgba(105, 203, 179, .22), transparent 28rem), radial-gradient(circle at 90% 84%, rgba(104, 180, 234, .20), transparent 31rem), #f5faf8; }
+      .portal::before, .portal::after { position: absolute; width: 260px; height: 260px; content: ""; border: 1px solid rgba(25, 126, 117, .12); border-radius: 50%; pointer-events: none; }
+      .portal::before { top: -130px; right: -56px; }
+      .portal::after { bottom: -170px; left: -92px; width: 350px; height: 350px; }
+      .content { position: relative; z-index: 1; width: min(1120px, 100%); margin: 0 auto; }
+      .brand { display: flex; align-items: center; margin-bottom: 26px; }
+      .brand-logo { display: block; width: min(330px, 78vw); height: auto; }
+      h1 { margin: 0; color: #153f3c; font-size: clamp(28px, 4vw, 42px); line-height: 1.25; letter-spacing: .5px; }
+      .intro { max-width: 620px; margin: 14px 0 38px; color: #68817e; font-size: 16px; line-height: 1.8; }
+      .role-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+      .role-card { position: relative; display: flex; min-height: 265px; padding: 30px; color: inherit; border: 1px solid rgba(128, 174, 166, .22); border-radius: 20px; flex-direction: column; text-decoration: none; background: rgba(255, 255, 255, .88); box-shadow: 0 12px 34px rgba(37, 87, 81, .07); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+      .role-card:hover, .role-card:focus-visible { outline: none; border-color: var(--accent); transform: translateY(-6px); box-shadow: 0 18px 42px rgba(37, 87, 81, .14); }
+      .role-card:focus-visible { box-shadow: 0 0 0 4px rgba(11, 110, 105, .18), 0 18px 42px rgba(37, 87, 81, .14); }
+      .role-icon { display: grid; width: 56px; height: 56px; color: var(--accent); border-radius: 16px; place-items: center; background: var(--tint); }
+      .role-icon svg { width: 30px; height: 30px; }
+      .role-card h2 { margin: 24px 0 10px; color: #234744; font-size: 21px; }
+      .role-card p { margin: 0; color: #748b88; font-size: 14px; line-height: 1.75; }
+      .enter { margin-top: auto; padding-top: 26px; color: var(--accent); font-size: 14px; font-weight: 600; }
+      .enter span { display: inline-block; margin-left: 6px; font-size: 18px; vertical-align: -1px; transition: transform .2s ease; }
+      .role-card:hover .enter span { transform: translateX(4px); }
+      .doctor { --accent: #127c74; --tint: #e7f5f1; }
+      .nurse { --accent: #357bb8; --tint: #eaf3fb; }
+      .patient { --accent: #a66d2e; --tint: #faf1e6; }
+      .footer { margin-top: 34px; color: #91a5a2; font-size: 12px; }
+      @media (max-width: 760px) { .portal { padding: 32px 20px; justify-content: flex-start; } .role-grid { grid-template-columns: 1fr; gap: 14px; } .role-card { min-height: 210px; padding: 24px; } .role-card h2 { margin-top: 18px; } .intro { margin-bottom: 28px; } }
+    </style>
+  </head>
+  <body>
+    <main class="portal">
+      <div class="content">
+        <div class="brand" aria-label="CGA-Smart 老年综合评估系统">
+          <img class="brand-logo" src="./brand/cga-smart-logo-horizontal.png" alt="CGA-Smart 综合评估 全程守护" />
+        </div>
+        <h1>请选择您的工作入口</h1>
+        <p class="intro">为医生、护士及患者提供协同的老年综合评估服务。当前业务系统使用 HTTP 连接，仅供演示，请勿输入真实身份信息或临床资料。</p>
+        <nav class="role-grid" aria-label="系统入口">
+          <a class="role-card doctor" href="http://47.114.90.122:9997/doctor.html"><div class="role-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v8M8 7h8"/><path d="M5.5 21v-2.5a4.5 4.5 0 0 1 4.5-4.5h4a4.5 4.5 0 0 1 4.5 4.5V21"/><circle cx="12" cy="8" r="5"/></svg></div><h2>医生端</h2><p>管理患者档案，开具评估处方，并审核综合评估结果。</p><div class="enter">进入医生工作台 <span>→</span></div></a>
+          <a class="role-card nurse" href="http://47.114.90.122:9995/nurse.html"><div class="role-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5V3h8v2.5"/><path d="M5 9.5h14v10.25A1.25 1.25 0 0 1 17.75 21h-11.5A1.25 1.25 0 0 1 5 19.75V9.5Z"/><path d="M9 14h6M12 11v6"/><path d="M8 9.5a4 4 0 0 1 8 0"/></svg></div><h2>护士端</h2><p>完成患者登记、评估执行、纸质处方补录及交接工作。</p><div class="enter">进入护士工作台 <span>→</span></div></a>
+          <a class="role-card patient" href="http://47.114.90.122:9998/patient.html"><div class="role-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/><path d="M18.5 4.5 20 6l2.5-2.5"/></svg></div><h2>患者端</h2><p>核验身份后完成待评估任务，便捷查看并填写评估内容。</p><div class="enter">开始健康评估 <span>→</span></div></a>
+        </nav>
+        <div class="footer">CGA-Smart · 老年综合评估与健康管理</div>
+      </div>
+    </main>
+  </body>
+</html>
